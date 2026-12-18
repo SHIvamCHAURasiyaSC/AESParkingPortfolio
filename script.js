@@ -215,7 +215,7 @@
 
       var url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));
       window.open(url, '_blank', 'noopener');
-      status.textContent = 'WhatsApp opened in a new tab with your details. Press send there to reach me.';
+      status.textContent = 'WhatsApp opened in a new tab with your details. Press send there to reach us.';
     });
   }
 
