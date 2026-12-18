@@ -1,34 +1,32 @@
 /* ==========================================================================
    Design tokens
-   Source: BMW corporate DESIGN.md (design-md skill). Token names kept.
-   Brand slots remapped: primary = orange, surface-dark = navy.
-   Deviations: on-primary is dark (white on #ff6a00 is 2.9:1), primary-text
-   is a darker orange for text on light surfaces, input borders use muted
-   so they meet the 3:1 non-text contrast rule.
+   Theme matched to the AES book cover: light saffron / peach surfaces with
+   blue text, and orange kept as the accent for highlights and moving parts.
+   Text colours meet WCAG AA contrast on every surface they are used on.
    ========================================================================== */
 :root {
-  --color-primary: #ff6a00;
-  --color-primary-active: #e65f00;
-  --color-primary-disabled: #d6d6d6;
-  --color-primary-text: #b84a00;
-  --color-ink: #262626;
-  --color-body: #3c3c3c;
-  --color-body-strong: #1a1a1a;
-  --color-muted: #6b6b6b;
-  --color-muted-soft: #9a9a9a;
-  --color-hairline: #e6e6e6;
-  --color-hairline-strong: #cccccc;
-  --color-canvas: #ffffff;
-  --color-surface-soft: #f7f7f7;
-  --color-surface-card: #fafafa;
-  --color-surface-strong: #ebebeb;
-  --color-surface-dark: #0b1f3b;
-  --color-surface-dark-elevated: #122b50;
-  --color-on-primary: #1a1a1a;
-  --color-on-dark: #ffffff;
-  --color-on-dark-soft: #b0c3de;
-  --color-hairline-on-dark: rgba(176, 195, 222, 0.24);
-  --color-error: #dc2626;
+  --color-primary: #ff7f30;
+  --color-primary-active: #f7741f;
+  --color-primary-disabled: #e3c9b1;
+  --color-primary-text: #123a78;
+  --color-ink: #123a78;
+  --color-body: #254a86;
+  --color-body-strong: #0b2a5b;
+  --color-muted: #4c6696;
+  --color-muted-soft: #8c9dbb;
+  --color-hairline: #ecd5be;
+  --color-hairline-strong: #d9b790;
+  --color-canvas: #fdf1e3;
+  --color-surface-soft: #fbe7d2;
+  --color-surface-card: #fff9f1;
+  --color-surface-strong: #f4d9bd;
+  --color-surface-dark: #f8d7b5;
+  --color-surface-dark-elevated: #fce6d0;
+  --color-on-primary: #0b2a5b;
+  --color-on-dark: #123a78;
+  --color-on-dark-soft: #34558f;
+  --color-hairline-on-dark: rgba(18, 58, 120, 0.22);
+  --color-error: #b42318;
 
   --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --type-display-xl: 700 64px/1.05 var(--font-sans);
@@ -96,6 +94,11 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+::selection {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
 img, svg { display: block; max-width: 100%; }
 h1, h2, h3, h4, p, dl, dd, figure { margin: 0; }
 a { color: inherit; }
@@ -146,14 +149,17 @@ main:focus { outline: none; }
 .band { padding-block: var(--space-section); }
 .band-canvas { background: var(--color-canvas); }
 .band-soft { background: var(--color-surface-soft); }
-.band-dark { background: var(--color-surface-dark); color: var(--color-on-dark); }
+.band-dark {
+  background: linear-gradient(135deg, var(--color-canvas) 0%, var(--color-surface-dark) 100%);
+  color: var(--color-on-dark);
+}
 
 .eyebrow {
   margin-bottom: var(--space-md);
   font: var(--type-label-uppercase);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
-  color: var(--color-muted);
+  color: var(--color-body-strong);
 }
 
 .band-dark .eyebrow { color: var(--color-on-dark-soft); }
@@ -285,15 +291,27 @@ main:focus { outline: none; }
 
 .brand {
   display: inline-flex;
-  flex-direction: column;
-  justify-content: center;
+  align-items: center;
+  gap: var(--space-sm);
   min-height: 44px;
   color: var(--color-ink);
   text-decoration: none;
   white-space: nowrap;
 }
 
-.brand-name { font: var(--type-title-md); }
+.brand-mark {
+  flex: none;
+  width: auto;
+  height: 40px;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.brand-name { font: var(--type-title-md); line-height: 1.2; }
 
 .brand-role {
   font: var(--type-caption);
@@ -332,8 +350,8 @@ main:focus { outline: none; }
 
 .site-nav li a:hover { color: var(--color-ink); }
 .site-nav li a:hover::after { background: var(--color-hairline-strong); }
-.site-nav li a.is-current { color: var(--color-primary-text); }
-.site-nav li a.is-current::after { background: var(--color-primary-text); }
+.site-nav li a.is-current { color: var(--color-ink); }
+.site-nav li a.is-current::after { background: var(--color-primary); }
 
 .nav-sheet-cta { display: none; }
 .nav-cta { display: none; margin-left: auto; }
@@ -350,6 +368,11 @@ main:focus { outline: none; }
 }
 
 @media (max-width: 767px) {
+  .nav-inner { gap: var(--space-sm); }
+  .brand { gap: var(--space-xs); }
+  .brand-mark { height: 34px; }
+  .brand-name { font-size: 16px; }
+
   html:not(.js) .nav-inner { flex-wrap: wrap; row-gap: 0; padding-block: var(--space-xs); }
   html:not(.js) .site-nav ul { flex-wrap: wrap; gap: 0 var(--space-md); }
   html:not(.js) .site-nav li a { min-height: 44px; }
@@ -401,7 +424,7 @@ main:focus { outline: none; }
   }
 
   .js .site-nav li a::after { display: none; }
-  .js .site-nav li a.is-current { color: var(--color-primary-text); }
+  .js .site-nav li a.is-current { color: var(--color-ink); }
   .js .nav-sheet-cta { display: flex; width: 100%; margin-top: var(--space-lg); }
 
   .menu-open { overflow: hidden; }
@@ -415,12 +438,16 @@ main:focus { outline: none; }
 .hero-grid {
   display: grid;
   gap: var(--space-xxl);
-  align-items: center;
+  align-items: start;
 }
 
 .hero h1 {
-  margin-bottom: var(--space-sm);
+  margin-bottom: var(--space-xl);
   font: var(--type-display-xl);
+  font-size: clamp(1.05rem, 5.25vw, 4rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
   color: var(--color-on-dark);
 }
 
@@ -586,7 +613,7 @@ html:not(.js) .tablist { display: none; }
 
 .tab-num { font: var(--type-caption); letter-spacing: var(--tracking-caption); }
 .tab:hover { color: var(--color-ink); border-bottom-color: var(--color-hairline-strong); }
-.tab[aria-selected="true"] { color: var(--color-ink); border-bottom-color: var(--color-primary-text); }
+.tab[aria-selected="true"] { color: var(--color-ink); border-bottom-color: var(--color-primary); }
 .tab:focus-visible { outline-offset: -2px; }
 
 html:not(.js) .design-panel + .design-panel {
@@ -961,8 +988,10 @@ html:not(.js) .design-panel + .design-panel {
 
 .form-card {
   padding: var(--space-xl);
-  background: var(--color-canvas);
+  background: var(--color-surface-card);
   color: var(--color-body);
+  border: 1px solid var(--color-hairline);
+  box-shadow: 0 18px 40px rgba(18, 58, 120, 0.10);
 }
 
 .form-card h3 { margin-bottom: var(--space-xs); font: var(--type-display-sm); color: var(--color-ink); }
@@ -1024,11 +1053,13 @@ html:not(.js) .design-panel + .design-panel {
 .site-footer {
   padding-block: var(--space-footer) var(--space-xl);
   background: var(--color-surface-soft);
+  border-top: 1px solid var(--color-hairline);
   font: var(--type-body-sm);
 }
 
 .footer-grid { display: grid; gap: var(--space-xl); }
 .footer-brand .brand { margin-bottom: var(--space-sm); }
+.footer-brand .brand-mark { height: 48px; }
 .footer-brand p { max-width: 38ch; }
 
 .site-footer h2 { margin-bottom: var(--space-sm); font: var(--type-title-sm); color: var(--color-ink); }
@@ -1067,7 +1098,7 @@ html:not(.js) .design-panel + .design-panel {
    ========================================================================== */
 @media (max-width: 767px) {
   .band, .hero { padding-block: var(--space-xxl); }
-  .hero h1 { font: var(--type-display-xl-mobile); }
+  .hero h1 { margin-bottom: var(--space-lg); }
   .section-head h2, .about-copy h2, .contact-copy h2 { font: var(--type-display-md); }
   .design-intro h3 { font: var(--type-display-sm); }
   .spec { padding-inline: var(--space-sm); }
@@ -1183,9 +1214,7 @@ html:not(.js) .design-panel + .design-panel {
 
 .range-also strong { font-weight: 700; color: var(--color-ink); }
 
-/* Site photo gallery (Projects) */
-.work { margin-top: var(--space-section); }
-
+/* Site photo gallery */
 .gallery {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1219,8 +1248,9 @@ html:not(.js) .design-panel + .design-panel {
   bottom: 0;
   max-width: 100%;
   padding: 6px 10px;
-  background: var(--color-surface-dark);
-  color: var(--color-on-dark);
+  background: rgba(253, 241, 227, 0.94);
+  color: var(--color-ink);
+  border-top: 2px solid var(--color-primary);
   font: var(--type-caption);
   letter-spacing: var(--tracking-caption);
 }
@@ -1285,6 +1315,6 @@ html:not(.js) .design-panel + .design-panel {
 @media (max-width: 767px) {
   .range-head h3,
   .sub-head h3 { font: var(--type-display-sm); }
-  .range, .work, .clients { margin-top: var(--space-xxl); }
+  .range, .clients { margin-top: var(--space-xxl); }
   .range { padding-top: var(--space-xxl); }
 }
