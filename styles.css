@@ -504,7 +504,7 @@ main:focus { outline: none; }
 .photo-slot {
   position: relative;
   width: 100%;
-  max-width: 440px;
+  max-width: 260px;
   justify-self: center;
   aspect-ratio: 4 / 5;
   background: var(--color-surface-dark-elevated);
@@ -524,13 +524,13 @@ main:focus { outline: none; }
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: var(--space-md);
-  padding: var(--space-lg);
+  gap: var(--space-sm);
+  padding: var(--space-md);
   text-align: center;
   color: var(--color-on-dark-soft);
 }
 
-.photo-placeholder svg { width: 45%; height: auto; opacity: 0.6; }
+.photo-placeholder svg { width: 42%; height: auto; opacity: 0.6; }
 .photo-placeholder strong { font: var(--type-title-sm); color: var(--color-on-dark); }
 .photo-placeholder span { font: var(--type-caption); letter-spacing: var(--tracking-caption); }
 
@@ -1138,7 +1138,7 @@ html:not(.js) .design-panel + .design-panel {
 /* Name under the photo slot */
 .photo-figure {
   width: 100%;
-  max-width: 440px;
+  max-width: 260px;
   justify-self: center;
 }
 
@@ -1153,7 +1153,7 @@ html:not(.js) .design-panel + .design-panel {
   border-left: 3px solid var(--color-primary);
 }
 
-.photo-name { font: var(--type-title-lg); color: var(--color-on-dark); }
+.photo-name { font: var(--type-title-md); color: var(--color-on-dark); }
 
 .photo-role {
   font: var(--type-caption);
