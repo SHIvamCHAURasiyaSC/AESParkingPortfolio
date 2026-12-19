@@ -1,6 +1,17 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.aescarparking.com"
+        }
+      ],
+      "destination": "https://aescarparking.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
