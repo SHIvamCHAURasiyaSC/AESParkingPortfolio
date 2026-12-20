@@ -113,8 +113,9 @@
       tab.tabIndex = selected ? 0 : -1;
       panels[i].hidden = !selected;
     });
+    /* No scrollIntoView here: on page load it used to pull the visitor down to the
+       tabs. Keyboard focus scrolls the tab into view on its own when needed. */
     if (focus) { tabs[index].focus(); }
-    tabs[index].scrollIntoView({ block: 'nearest', inline: 'nearest' });
   }
 
   tabs.forEach(function (tab, index) {
