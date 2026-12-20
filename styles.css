@@ -1343,3 +1343,178 @@ html:not(.js) .design-panel + .design-panel {
   .range, .clients { margin-top: var(--space-xxl); }
   .range { padding-top: var(--space-xxl); }
 }
+
+/* ==========================================================================
+   FAQ (home and service pages)
+   ========================================================================== */
+.design-more { margin-top: var(--space-md); }
+
+.faq-list {
+  max-width: 920px;
+  border-top: 1px solid var(--color-ink);
+}
+
+.faq-item { border-bottom: 1px solid var(--color-hairline-strong); }
+
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding-block: var(--space-md);
+  font: var(--type-title-md);
+  color: var(--color-ink);
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker { display: none; }
+
+.faq-item summary::after {
+  content: "";
+  flex: none;
+  width: 10px;
+  height: 10px;
+  margin-right: 4px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 150ms ease;
+}
+
+.faq-item[open] summary::after { transform: rotate(-135deg); }
+
+.faq-item p {
+  max-width: 76ch;
+  padding-bottom: var(--space-md);
+  color: var(--color-body);
+}
+
+/* ==========================================================================
+   Service pages
+   ========================================================================== */
+.crumbs {
+  margin-bottom: var(--space-lg);
+  font: var(--type-body-sm);
+  color: var(--color-on-dark-soft);
+}
+
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.crumbs li + li::before {
+  content: "/";
+  margin-right: var(--space-xs);
+  opacity: 0.6;
+}
+
+.crumbs a {
+  display: inline-block;
+  padding-block: 6px;
+  color: var(--color-on-dark);
+  text-underline-offset: 3px;
+}
+
+.service-hero h1 { max-width: 20ch; }
+
+.service-hero .quick-facts {
+  max-width: 640px;
+  margin-top: var(--space-xl);
+}
+
+.sub-head h2 {
+  font: var(--type-display-md);
+  color: var(--color-ink);
+}
+
+.range-item h3 {
+  font: var(--type-title-sm);
+  color: var(--color-ink);
+}
+
+.page-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.page-gallery figure { position: relative; }
+
+.page-gallery img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  background: var(--color-surface-strong);
+}
+
+.page-gallery figcaption {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  max-width: 100%;
+  padding: 6px 10px;
+  background: rgba(253, 241, 227, 0.94);
+  color: var(--color-ink);
+  border-top: 2px solid var(--color-primary);
+  font: var(--type-caption);
+  letter-spacing: var(--tracking-caption);
+}
+
+.cta-grid {
+  display: grid;
+  gap: var(--space-xl);
+  align-items: end;
+}
+
+.cta-grid h2 {
+  margin-bottom: var(--space-md);
+  font: var(--type-display-lg);
+  color: var(--color-on-dark);
+}
+
+.cta-grid p {
+  max-width: 52ch;
+  color: var(--color-on-dark-soft);
+}
+
+.service-links {
+  margin-top: var(--space-xl);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--color-hairline-on-dark);
+  font: var(--type-body-sm);
+  color: var(--color-on-dark-soft);
+}
+
+.service-links a {
+  display: inline-block;
+  padding-block: 6px;
+  color: var(--color-on-dark);
+  text-underline-offset: 3px;
+}
+
+@media (min-width: 768px) {
+  .page-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1024px) {
+  .cta-grid { grid-template-columns: 7fr 5fr; column-gap: var(--space-section); }
+  .cta-grid .actions { justify-content: flex-end; }
+}
+
+@media (max-width: 767px) {
+  .sub-head h2 { font: var(--type-display-sm); }
+  .cta-grid h2 { font: var(--type-display-md); }
+}
+
+.onsite-list { margin-bottom: var(--space-xl); max-width: 920px; }
+.page-gallery.is-portrait img { aspect-ratio: 4 / 5; }

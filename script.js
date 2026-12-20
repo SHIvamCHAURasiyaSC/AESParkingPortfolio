@@ -200,9 +200,8 @@
 
   /* ---------------- Highlight the nav link for the section in view ---------------- */
   var navLinks = Array.prototype.slice.call(nav.querySelectorAll('li a[href^="#"]'));
-  var sections = navLinks
-    .map(function (link) { return document.querySelector(link.getAttribute('href')); })
-    .filter(Boolean);
+  /* Observe every section so sections without a nav link (such as FAQ) clear the highlight. */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
 
   function setCurrent(id) {
     navLinks.forEach(function (link) {
