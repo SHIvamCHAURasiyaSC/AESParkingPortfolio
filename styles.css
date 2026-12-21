@@ -580,6 +580,10 @@ main:focus { outline: none; }
   .spec { padding-inline: var(--space-lg); }
 }
 
+@media (min-width: 1280px) {
+  .hero-grid { grid-template-columns: 1fr 1fr; }
+}
+
 /* ==========================================================================
    Designs: tabs, panels and technical drawings
    ========================================================================== */
@@ -1163,7 +1167,7 @@ html:not(.js) .design-panel + .design-panel {
 /* CEO portrait + leadership team under it (hero right column) */
 .hero-people {
   width: 100%;
-  max-width: 520px;
+  max-width: 640px;
   justify-self: center;
   display: flex;
   flex-direction: column;
@@ -1199,16 +1203,19 @@ html:not(.js) .design-panel + .design-panel {
 .team-roster { width: 100%; }
 
 .team-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: var(--space-lg) var(--space-md);
-  max-width: 300px;
+  max-width: 340px;
   margin: 0 auto;
   padding: 0;
   list-style: none;
 }
 
 .team-member {
+  flex: 0 0 132px;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1241,10 +1248,11 @@ html:not(.js) .design-panel + .design-panel {
 
 @media (min-width: 1024px) {
   .team-list {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: var(--space-sm) var(--space-xs);
-    max-width: 440px;
+    gap: var(--space-md) var(--space-xs);
+    max-width: 360px;
   }
+
+  .team-member { flex-basis: 104px; }
 
   .team-avatar { width: 76px; height: 76px; }
   .team-name { font-size: 13px; }
@@ -1252,8 +1260,24 @@ html:not(.js) .design-panel + .design-panel {
 }
 
 @media (min-width: 1280px) {
+  .team-list {
+    gap: var(--space-md) var(--space-xs);
+    max-width: 580px;
+  }
+
+  .team-member { flex-basis: 104px; }
+
   .team-avatar { width: 80px; height: 80px; }
-  .team-role { font-size: var(--type-caption); letter-spacing: 0.2px; }
+}
+
+@media (min-width: 1400px) {
+  .team-list {
+    gap: var(--space-md) var(--space-sm);
+    max-width: 620px;
+  }
+
+  .team-member { flex-basis: 112px; }
+  .team-role { font-size: 12px; }
 }
 
 /* Full range (end of Designs) */
