@@ -991,6 +991,8 @@ html:not(.js) .design-panel + .design-panel {
 .contact-list dd { font: var(--type-title-sm); color: var(--color-on-dark); overflow-wrap: anywhere; }
 .contact-list a { display: inline-block; padding-block: var(--space-sm); text-decoration: none; }
 .contact-list a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.contact-tag { font: var(--type-caption); letter-spacing: var(--tracking-caption); color: var(--color-muted); }
+.contact-list .contact-tag { color: var(--color-on-dark-soft); }
 
 .form-card {
   padding: var(--space-xl);
@@ -1069,6 +1071,7 @@ html:not(.js) .design-panel + .design-panel {
 .footer-brand p { max-width: 38ch; }
 
 .site-footer h2 { margin-bottom: var(--space-sm); font: var(--type-title-sm); color: var(--color-ink); }
+.footer-brand h2 { margin-top: var(--space-lg); }
 .site-footer ul.footer-links { margin: 0; padding: 0; list-style: none; }
 
 .footer-links a {
@@ -1414,6 +1417,16 @@ html:not(.js) .design-panel + .design-panel {
   color: var(--color-muted);
 }
 
+.footer-contact {
+  margin-bottom: var(--space-sm);
+  font-style: normal;
+  color: var(--color-body);
+}
+
+.footer-contact p + p { margin-top: var(--space-xs); }
+.footer-contact a { color: var(--color-body); text-decoration: none; }
+.footer-contact a:hover { color: var(--color-ink); text-decoration: underline; text-underline-offset: 3px; }
+
 @media (min-width: 768px) {
   .range-list { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-xl); }
   .gallery { grid-auto-rows: 220px; gap: var(--space-md); }
@@ -1604,7 +1617,8 @@ html:not(.js) .design-panel + .design-panel {
 
 @media (min-width: 1024px) {
   .cta-grid { grid-template-columns: 7fr 5fr; column-gap: var(--space-section); }
-  .cta-grid .actions { justify-content: flex-end; }
+  .cta-grid .actions { flex-direction: column; align-items: stretch; justify-content: flex-end; }
+  .cta-grid .actions .btn { width: 100%; }
 }
 
 @media (max-width: 767px) {
