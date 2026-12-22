@@ -1424,7 +1424,7 @@ html:not(.js) .design-panel + .design-panel {
 }
 
 .footer-contact p + p { margin-top: var(--space-xs); }
-.footer-contact a { color: var(--color-body); text-decoration: none; }
+.footer-contact a { color: var(--color-body); text-decoration: none; display: inline-block; padding-block: 4px; }
 .footer-contact a:hover { color: var(--color-ink); text-decoration: underline; text-underline-offset: 3px; }
 
 @media (min-width: 768px) {
