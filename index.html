@@ -125,7 +125,7 @@
         "name": "Which car parking system is right for my building?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "It depends on your available space, the number of cars and the height you can use. A stack parking system is the simplest way to fit two cars in one bay. A puzzle parking system fits more cars on multiple levels, and a tower parking system gives the most cars in the smallest footprint. We visit your site first and recommend the system that fits."
+          "text": "It depends on your available space, the number of cars and the height you can use. We supply a 4 Post Mechanical Stacker for 2 cars and a Three Level Dependent Mechanical Stack for 3 cars, five puzzle parking layouts, and two RCC tower parking layouts. We visit your site first and recommend the system that fits."
         }
       },
       {
@@ -133,7 +133,7 @@
         "name": "What is the difference between a stack, puzzle and tower parking system?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A stack parking system lifts a car on a platform so another can park underneath; we supply two-level and three-level stackers. A puzzle parking system moves pallets up, down and sideways, so any car can be retrieved without moving the others by hand. A tower parking system uses a central lift to carry cars to racks on either side, giving the highest capacity in a small plot."
+          "text": "A stack parking system lifts a car on a platform so another can park underneath; the data sheets cover 2-car and 3-car stack models. A puzzle parking system moves pallets up, down and sideways across levels, in on-ground, pit type, hydraulic and back to back layouts. A tower parking system uses a central lift with car bays on both sides; the data sheets cover the RCC Type and RCC Type 2×2."
         }
       },
       {
@@ -176,12 +176,6 @@
   <!-- Shared drawing symbols and icons -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
-      <pattern id="bp-grid" width="20" height="20" patternUnits="userSpaceOnUse">
-        <path d="M20 0H0V20" fill="none" stroke="#123a78" stroke-width="0.5"/>
-      </pattern>
-      <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-        <path d="M0 0V8" stroke="#c9a986" stroke-width="1"/>
-      </pattern>
       <symbol id="car" viewBox="0 0 64 22">
         <path fill="currentColor" d="M2 17.5V13c0-1.4 1-2.4 2.4-2.6L13 9.2l7.5-5.6c1.1-.8 2.4-1.2 3.8-1.2h14.9c1.6 0 3.1.6 4.2 1.7L49 9.2l9.6 1.4c2 .3 3.4 1.9 3.4 3.9v3z"/>
         <path style="fill: var(--car-hub)" d="M22.2 4.6c.6-.5 1.3-.7 2.1-.7H31v4.7H16.6zM33 3.9h6c1.2 0 2.3.5 3.1 1.3l3.7 3.4H33z"/>
@@ -189,10 +183,6 @@
         <circle fill="currentColor" cx="48" cy="17.5" r="4.2"/>
         <circle style="fill: var(--car-hub)" cx="16" cy="17.5" r="1.7"/>
         <circle style="fill: var(--car-hub)" cx="48" cy="17.5" r="1.7"/>
-      </symbol>
-      <symbol id="car-top" viewBox="0 0 24 62">
-        <rect fill="currentColor" x="1" y="1" width="22" height="60" rx="6"/>
-        <path style="fill: var(--car-hub)" d="M4.5 17h15l-1.8 8.5H6.3zM5.5 44.5h13l1 6h-15z"/>
       </symbol>
       <symbol id="i-whatsapp" viewBox="0 0 24 24">
         <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -339,7 +329,7 @@
             <p class="eyebrow">Parking designs</p>
             <h2 id="designs-title">Select the system that fits your needs</h2>
           </div>
-          <p>Each design below shows how the system is built, how a car is parked and retrieved, and the space it needs. Orange marks the parts that move.</p>
+          <p>Arrangement drawings and size tables for each system, reproduced from the client's CAD data sheets. All dimensions are in millimetres.</p>
         </div>
 
         <div class="tablist" role="tablist" aria-label="Parking systems">
@@ -352,535 +342,538 @@
         <div class="design-panel" role="tabpanel" id="design-stack" aria-labelledby="tab-stack" tabindex="0">
           <div class="design-intro">
             <div>
-              <p class="design-tag">Mechanical · 2 levels</p>
+              <p class="design-tag">Mechanical stack parking</p>
               <h3>Stack parking system</h3>
-              <p>Two cars in the space of one. A hydraulic platform lifts the first car so a second car parks underneath. It is the simplest way to double the parking in a stilt or open area.</p>
+              <p>Two stack models from the client data sheets: a 4 Post Mechanical Stacker that parks 2 cars, and a Three Level Dependent Mechanical Stack that parks 3 cars in one bay.</p>
               <p class="design-more"><a class="link-cta" href="/stack-parking-system/">Stack parking system details</a></p>
             </div>
             <dl class="quick-facts">
-              <div><dt>Cars per unit</dt><dd>2</dd></div>
-              <div><dt>Bay size</dt><dd>2.6 × 5.4 m</dd></div>
-              <div><dt>Clear height</dt><dd>3.6 m</dd></div>
+              <div><dt>Models</dt><dd>2</dd></div>
+              <div><dt>Cars per unit</dt><dd>2 – 3</dd></div>
+              <div><dt>Height</dt><dd>4000–6150 mm</dd></div>
             </dl>
           </div>
-
-          <div class="drawings">
-            <figure class="drawing">
-              <div class="drawing-head"><span>Fig. 1 · Side elevation</span><span>Typical, not to scale</span></div>
-              <div class="drawing-canvas">
-                <svg class="dw" viewBox="0 0 480 320" role="img" aria-labelledby="stack-f1">
-                  <title id="stack-f1">Side elevation of a two-level stack parking unit. The upper car sits on a platform 2.0 metres above the floor, with a second car parked underneath.</title>
-                  <rect class="grid" width="480" height="320" fill="url(#bp-grid)"/>
-                  <rect x="20" y="262" width="440" height="10" fill="url(#hatch)"/>
-                  <path class="g" d="M20 262H460"/>
-                  <rect class="box" x="100" y="82" width="10" height="180"/>
-                  <rect class="box" x="355" y="82" width="10" height="180"/>
-                  <path class="s" d="M355 100h-5M355 116h-5M355 132h-5M355 148h-5"/>
-                  <rect class="box" x="62" y="238" width="30" height="24"/>
-                  <path class="s" d="M92 250H100"/>
-                  <use href="#car" x="122" y="186" width="220" height="76"/>
-                  <g class="a">
-                    <rect x="110" y="162" width="245" height="6"/>
-                    <use href="#car" x="122" y="86" width="220" height="76"/>
-                  </g>
-                  <path class="a-s" d="M410 150V240M403 158l7-8 7 8M403 232l7 8 7-8"/>
-                  <text class="t" x="410" y="138" text-anchor="middle">lift</text>
-                  <path class="dim" d="M40 82V262M34 82h12M34 162h12M34 262h12"/>
-                  <text class="t" transform="translate(30 212) rotate(-90)" text-anchor="middle">2.0 m</text>
-                  <text class="t" transform="translate(30 122) rotate(-90)" text-anchor="middle">1.6 m</text>
-                  <path class="dim" d="M100 292H365M100 286v12M365 286v12"/>
-                  <text class="t" x="232" y="312" text-anchor="middle">5.4 m</text>
-                  <g class="mk"><circle cx="105" cy="64" r="12"/><text x="105" y="68.5">1</text></g>
-                  <g class="mk"><circle cx="382" cy="165" r="12"/><text x="382" y="169.5">2</text></g>
-                  <g class="mk"><circle cx="77" cy="222" r="12"/><text x="77" y="226.5">3</text></g>
-                  <g class="mk"><circle cx="382" cy="116" r="12"/><text x="382" y="120.5">4</text></g>
-                </svg>
-              </div>
-              <figcaption>
-                <ol class="legend">
-                  <li><span class="legend-num" aria-hidden="true">1</span><span><strong>Steel posts</strong> bolted to the floor</span></li>
-                  <li><span class="legend-num" aria-hidden="true">2</span><span><strong>Upper platform</strong> that lifts the car</span></li>
-                  <li><span class="legend-num" aria-hidden="true">3</span><span><strong>Hydraulic power pack</strong> with key or push-button control</span></li>
-                  <li><span class="legend-num" aria-hidden="true">4</span><span><strong>Safety locks</strong> that hold the platform at the top</span></li>
-                </ol>
-              </figcaption>
-            </figure>
-
-            <figure class="drawing">
-              <div class="drawing-head"><span>Fig. 2 · Parking sequence</span><span>Typical, not to scale</span></div>
-              <div class="drawing-canvas">
-                <svg class="dw" viewBox="0 0 480 320" role="img" aria-labelledby="stack-f2">
-                  <title id="stack-f2">Three steps. First, both cars are parked. Second, the lower car drives out. Third, the platform lowers so the upper car can drive out.</title>
-                  <rect class="grid" width="480" height="320" fill="url(#bp-grid)"/>
-                  <path class="s dash" d="M162 30V300M312 30V300"/>
-                  <text class="t t-ink" x="20" y="44">1  Parked</text>
-                  <text class="t t-ink" x="170" y="44">2  Lower car out</text>
-                  <text class="t t-ink" x="320" y="44">3  Platform down</text>
-                  <rect x="20" y="250" width="140" height="8" fill="url(#hatch)"/>
-                  <rect x="170" y="250" width="140" height="8" fill="url(#hatch)"/>
-                  <rect x="320" y="250" width="140" height="8" fill="url(#hatch)"/>
-                  <path class="g" d="M20 250H160M170 250H310M320 250H460"/>
-
-                  <rect class="box" x="30" y="120" width="6" height="130"/>
-                  <rect class="box" x="144" y="120" width="6" height="130"/>
-                  <rect class="p" x="36" y="184" width="108" height="4"/>
-                  <use href="#car" x="40" y="150" width="100" height="34"/>
-                  <use href="#car" x="40" y="216" width="100" height="34"/>
-
-                  <rect class="box" x="180" y="120" width="6" height="130"/>
-                  <rect class="box" x="294" y="120" width="6" height="130"/>
-                  <rect class="p" x="186" y="184" width="108" height="4"/>
-                  <use href="#car" x="190" y="150" width="100" height="34"/>
-                  <use class="ghost" href="#car" x="190" y="216" width="100" height="34"/>
-                  <path class="a-s" d="M196 274H286M280 268l6 6-6 6"/>
-                  <text class="t" x="240" y="298" text-anchor="middle">drive out</text>
-
-                  <rect class="box" x="330" y="120" width="6" height="130"/>
-                  <rect class="box" x="444" y="120" width="6" height="130"/>
-                  <rect class="p ghost" x="336" y="184" width="108" height="4"/>
-                  <path class="a-s dash" d="M390 158V202"/>
-                  <path class="a-s" d="M384 196l6 6 6-6"/>
-                  <g class="a">
-                    <rect x="336" y="246" width="108" height="4"/>
-                    <use href="#car" x="340" y="212" width="100" height="34"/>
-                  </g>
-                  <path class="a-s" d="M346 274H436M430 268l6 6-6 6"/>
-                  <text class="t" x="390" y="298" text-anchor="middle">upper car out</text>
-                </svg>
-              </div>
-              <figcaption>This is dependent parking: the lower car must leave before the upper car can come down. It works best when both cars belong to the same home or office.</figcaption>
-            </figure>
+          <div class="model-grid is-pair">
+<article class="model-card">
+<header class="model-head">
+<p class="model-kicker">Stack · 4 post · 2 cars</p>
+<h4>4 Post Mechanical Stacker</h4>
+<p>Two cars in one bay: one car parks on the raised platform and one underneath. The data sheet shows the plan, side elevation and front elevation.</p>
+</header>
+<div class="model-body-grid">
+<figure class="model-figure">
+<img src="/images/datasheet-stack-4post.webp" width="1400" height="1104" loading="lazy" decoding="async" alt="CAD plan, side elevation and front elevation of the 4 Post Mechanical Stacker, showing a 5000 mm by 1950 mm plan and 4000 mm height.">
+<figcaption>Plan, side elevation and front elevation from the client data sheet.</figcaption>
+</figure>
+<div class="model-side">
+<dl class="spec-table">
+<div><dt>Cars</dt><dd>2 — one on the raised platform, one underneath</dd></div>
+<div><dt>Overall plan</dt><dd>5000 mm × 1950 mm</dd></div>
+<div><dt>Platform</dt><dd>3872 mm long, with a 900 mm rear offset</dd></div>
+<div><dt>Height</dt><dd>4000 mm overall — 2050 mm below, 1950 mm above</dd></div>
+</dl>
+</div>
+</div>
+</article>
+<article class="model-card">
+<header class="model-head">
+<p class="model-kicker">Stack · 3 level · 3 cars</p>
+<h4>Three Level Dependent Mechanical Stack</h4>
+<p>Three cars in one bay, one on each level. The data sheet gives the plan for the bay, the height of each level and the width at each level.</p>
+</header>
+<div class="model-body-grid">
+<figure class="model-figure">
+<img src="/images/datasheet-stack-3level.webp" width="1400" height="1265" loading="lazy" decoding="async" alt="CAD plan and elevations of the Three Level Dependent Mechanical Stack, showing a 5750 mm by 2725 mm plan and three 2050 mm levels.">
+<figcaption>Plan and elevations from the client data sheet.</figcaption>
+</figure>
+<div class="model-side">
+<dl class="spec-table">
+<div><dt>Cars</dt><dd>3 — one on each level</dd></div>
+<div><dt>Overall plan</dt><dd>5750 mm × 2725 mm</dd></div>
+<div><dt>Height</dt><dd>3 levels × 2050 mm = 6150 mm</dd></div>
+<div><dt>Level width</dt><dd>2050 mm top, 2150 mm middle, 2350 mm ground</dd></div>
+</dl>
+</div>
+</div>
+</article>
           </div>
-
-          <div class="design-details">
-            <div>
-              <h4>How it works</h4>
-              <ol class="steps">
-                <li>Drive the first car onto the platform at floor level.</li>
-                <li>Hold the control button. The platform lifts and locks at the top.</li>
-                <li>Park the second car underneath.</li>
-                <li>To use the upper car, move the lower car out and lower the platform.</li>
-              </ol>
-            </div>
-            <div>
-              <h4>Typical specifications</h4>
-              <dl class="spec-table">
-                <div><dt>Cars per unit</dt><dd>2 (one up, one down)</dd></div>
-                <div><dt>Bay size</dt><dd>2.6 m wide × 5.4 m long</dd></div>
-                <div><dt>Clear height</dt><dd>3.6 m, or less with a pit</dd></div>
-                <div><dt>Car size</dt><dd>Up to 5.0 m long, 1.9 m wide</dd></div>
-                <div><dt>Platform load</dt><dd>Up to 2,000 kg</dd></div>
-                <div><dt>Drive</dt><dd>Hydraulic, single- or three-phase</dd></div>
-                <div><dt>Lift time</dt><dd>About 60 seconds</dd></div>
-                <div><dt>Types we supply</dt><dd>Hydraulic two-post, mechanical four-post and mechanical two-post cantilever stackers. Three-level stackers (hydraulic or mechanical, on-ground or pit type) for three cars</dd></div>
-              </dl>
-              <p class="design-note">Typical values. We confirm the exact sizes after a site survey.</p>
-            </div>
-            <div>
-              <h4>Best for</h4>
-              <ul class="check-list">
-                <li>Bungalows and row houses</li>
-                <li>Small housing societies with stilt parking</li>
-                <li>Offices with assigned parking</li>
-              </ul>
-              <h4>Your site needs</h4>
-              <ul class="check-list">
-                <li>A level concrete floor</li>
-                <li>3.6 m clear height, or space for a pit</li>
-                <li>A power point near the unit</li>
-              </ul>
-            </div>
-          </div>
+          <p class="design-note">Dimensions in millimetres, as marked on the client data sheets. The final layout is confirmed after a site survey.</p>
         </div>
 
         <!-- 02 Puzzle --------------------------------------------------- -->
         <div class="design-panel" role="tabpanel" id="design-puzzle" aria-labelledby="tab-puzzle" tabindex="0">
           <div class="design-intro">
             <div>
-              <p class="design-tag">Mechanical · lift and slide</p>
+              <p class="design-tag">Mechanical &amp; hydraulic puzzle parking</p>
               <h3>Puzzle parking system</h3>
-              <p>Pallets move up, down and sideways like a sliding puzzle, so any car can come out without the others being moved by hand. One slot per level stays empty to give the pallets room to move.</p>
+              <p>Five puzzle layouts from the client data sheets: on-ground, pit type with −1 or −2 levels, a 3 level hydraulic pit type, and back to back parking. Each table gives the dimensions and the SUV / sedan split for every car count.</p>
               <p class="design-more"><a class="link-cta" href="/puzzle-parking-system/">Puzzle parking system details</a></p>
             </div>
             <dl class="quick-facts">
-              <div><dt>Levels</dt><dd>2 to 6</dd></div>
-              <div><dt>Bay width</dt><dd>2.5 m</dd></div>
-              <div><dt>Retrieval</dt><dd>1–2 min</dd></div>
+              <div><dt>Layouts</dt><dd>5</dd></div>
+              <div><dt>Cars</dt><dd>3 – 72</dd></div>
+              <div><dt>On-ground levels</dt><dd>2 – 5</dd></div>
             </dl>
           </div>
-
-          <div class="drawings">
-            <figure class="drawing">
-              <div class="drawing-head"><span>Fig. 1 · Front elevation</span><span>Typical, not to scale</span></div>
-              <div class="drawing-canvas">
-                <svg class="dw" viewBox="0 0 480 320" role="img" aria-labelledby="puzzle-f1">
-                  <title id="puzzle-f1">Front elevation of a puzzle parking system with 4 bays and 3 levels. A pallet on the middle level lowers into the empty slot at ground level.</title>
-                  <rect class="grid" width="480" height="320" fill="url(#bp-grid)"/>
-                  <rect x="50" y="262" width="410" height="10" fill="url(#hatch)"/>
-                  <path class="g" d="M50 262H460"/>
-                  <path class="s" d="M80 50V262M170 50V262M260 50V262M350 50V262M440 50V262"/>
-                  <path class="s s-bold" d="M80 50H440"/>
-                  <rect class="box" x="118" y="40" width="14" height="10"/>
-                  <rect class="box" x="208" y="40" width="14" height="10"/>
-                  <rect class="box" x="298" y="40" width="14" height="10"/>
-                  <rect class="box" x="388" y="40" width="14" height="10"/>
-                  <g class="p">
-                    <rect x="84" y="112" width="82" height="6"/>
-                    <rect x="174" y="112" width="82" height="6"/>
-                    <rect x="264" y="112" width="82" height="6"/>
-                    <rect x="354" y="112" width="82" height="6"/>
-                    <rect x="84" y="184" width="82" height="6"/>
-                    <rect x="174" y="184" width="82" height="6"/>
-                    <rect x="354" y="184" width="82" height="6"/>
-                    <rect x="84" y="256" width="82" height="6"/>
-                    <rect x="174" y="256" width="82" height="6"/>
-                    <rect x="354" y="256" width="82" height="6"/>
-                  </g>
-                  <use href="#car" x="85" y="84" width="80" height="28"/>
-                  <use href="#car" x="175" y="84" width="80" height="28"/>
-                  <use href="#car" x="265" y="84" width="80" height="28"/>
-                  <use href="#car" x="85" y="156" width="80" height="28"/>
-                  <use href="#car" x="175" y="156" width="80" height="28"/>
-                  <use href="#car" x="355" y="156" width="80" height="28"/>
-                  <use href="#car" x="85" y="228" width="80" height="28"/>
-                  <use href="#car" x="175" y="228" width="80" height="28"/>
-                  <use href="#car" x="355" y="228" width="80" height="28"/>
-                  <g class="a">
-                    <rect x="264" y="184" width="82" height="6"/>
-                    <use href="#car" x="265" y="156" width="80" height="28"/>
-                  </g>
-                  <path class="a-s dash" d="M305 198V240"/>
-                  <path class="a-s" d="M299 236l6 6 6-6"/>
-                  <text class="t" x="72" y="104" text-anchor="end">L3</text>
-                  <text class="t" x="72" y="176" text-anchor="end">L2</text>
-                  <text class="t" x="72" y="248" text-anchor="end">L1</text>
-                  <path class="dim" d="M30 50V262M24 50h12M24 262h12"/>
-                  <text class="t" transform="translate(22 156) rotate(-90)" text-anchor="middle">≈ 5.9 m</text>
-                  <path class="dim" d="M80 290H440M80 284v12M170 284v12M260 284v12M350 284v12M440 284v12"/>
-                  <text class="t" x="125" y="310" text-anchor="middle">2.5 m</text>
-                  <text class="t" x="215" y="310" text-anchor="middle">2.5 m</text>
-                  <text class="t" x="305" y="310" text-anchor="middle">2.5 m</text>
-                  <text class="t" x="395" y="310" text-anchor="middle">2.5 m</text>
-                  <g class="mk"><circle cx="80" cy="34" r="12"/><text x="80" y="38.5">1</text></g>
-                  <g class="mk"><circle cx="462" cy="112" r="12"/><text x="462" y="116.5">2</text></g>
-                  <g class="mk"><circle cx="462" cy="256" r="12"/><text x="462" y="260.5">3</text></g>
-                  <g class="mk"><circle cx="330" cy="222" r="12"/><text x="330" y="226.5">4</text></g>
-                  <g class="mk"><circle cx="247" cy="34" r="12"/><text x="247" y="38.5">5</text></g>
-                </svg>
-              </div>
-              <figcaption>
-                <ol class="legend">
-                  <li><span class="legend-num" aria-hidden="true">1</span><span><strong>Steel frame</strong> sized to your site</span></li>
-                  <li><span class="legend-num" aria-hidden="true">2</span><span><strong>Upper pallets</strong> lift and lower</span></li>
-                  <li><span class="legend-num" aria-hidden="true">3</span><span><strong>Ground pallets</strong> slide sideways</span></li>
-                  <li><span class="legend-num" aria-hidden="true">4</span><span><strong>Empty slot</strong> that lets the pallets move</span></li>
-                  <li><span class="legend-num" aria-hidden="true">5</span><span><strong>Drive motors</strong> with chain or wire rope</span></li>
-                </ol>
-              </figcaption>
-            </figure>
-
-            <figure class="drawing">
-              <div class="drawing-head"><span>Fig. 2 · Ground floor plan</span><span>Typical, not to scale</span></div>
-              <div class="drawing-canvas">
-                <svg class="dw" viewBox="0 0 480 320" role="img" aria-labelledby="puzzle-f2">
-                  <title id="puzzle-f2">Ground floor plan of the same system. Four bays, each 2.5 metres wide and 5.5 metres deep. Three bays hold cars on sliding pallets and one bay is the empty slot. A driveway of at least 6 metres runs in front.</title>
-                  <rect class="grid" width="480" height="320" fill="url(#bp-grid)"/>
-                  <path class="s" d="M90 60H390M90 185H390"/>
-                  <path class="s" d="M90 40H390M90 205H390M90 40V205M165 40V205M240 40V205M315 40V205M390 40V205"/>
-                  <g class="col">
-                    <rect x="86" y="36" width="8" height="8"/>
-                    <rect x="161" y="36" width="8" height="8"/>
-                    <rect x="236" y="36" width="8" height="8"/>
-                    <rect x="311" y="36" width="8" height="8"/>
-                    <rect x="386" y="36" width="8" height="8"/>
-                    <rect x="86" y="201" width="8" height="8"/>
-                    <rect x="161" y="201" width="8" height="8"/>
-                    <rect x="236" y="201" width="8" height="8"/>
-                    <rect x="311" y="201" width="8" height="8"/>
-                    <rect x="386" y="201" width="8" height="8"/>
-                  </g>
-                  <g class="p">
-                    <rect x="95" y="46" width="65" height="153"/>
-                    <rect x="170" y="46" width="65" height="153"/>
-                    <rect x="320" y="46" width="65" height="153"/>
-                  </g>
-                  <use href="#car-top" x="100.5" y="52" width="54" height="140"/>
-                  <use href="#car-top" x="175.5" y="52" width="54" height="140"/>
-                  <use href="#car-top" x="325.5" y="52" width="54" height="140"/>
-                  <rect class="a-s dash" x="245" y="46" width="65" height="153"/>
-                  <path class="a-s" d="M250 122H305M256 116l-6 6 6 6M299 116l6 6-6 6"/>
-                  <path class="dim" d="M90 28H390M90 23v10M165 23v10M240 23v10M315 23v10M390 23v10"/>
-                  <text class="t" x="127.5" y="18" text-anchor="middle">2.5 m</text>
-                  <text class="t" x="202.5" y="18" text-anchor="middle">2.5 m</text>
-                  <text class="t" x="277.5" y="18" text-anchor="middle">2.5 m</text>
-                  <text class="t" x="352.5" y="18" text-anchor="middle">2.5 m</text>
-                  <path class="dim" d="M60 40V205M54 40h12M54 205h12"/>
-                  <text class="t" transform="translate(52 122.5) rotate(-90)" text-anchor="middle">5.5 m</text>
-                  <text class="t" x="165" y="262" text-anchor="middle">Driveway, at least 6.0 m</text>
-                  <path class="s" d="M277 296V222M271 228l6-6 6 6"/>
-                  <text class="t" x="290" y="284">drive in and out</text>
-                  <rect class="box" x="400" y="215" width="16" height="24"/>
-                  <g class="mk"><circle cx="78" cy="222" r="12"/><text x="78" y="226.5">1</text></g>
-                  <g class="mk"><circle cx="412" cy="60" r="12"/><text x="412" y="64.5">2</text></g>
-                  <g class="mk"><circle cx="277" cy="165" r="12"/><text x="277" y="169.5">3</text></g>
-                  <g class="mk"><circle cx="440" cy="227" r="12"/><text x="440" y="231.5">4</text></g>
-                </svg>
-              </div>
-              <figcaption>
-                <ol class="legend">
-                  <li><span class="legend-num" aria-hidden="true">1</span><span><strong>Columns</strong> one bay apart</span></li>
-                  <li><span class="legend-num" aria-hidden="true">2</span><span><strong>Rails</strong> that the pallets run on</span></li>
-                  <li><span class="legend-num" aria-hidden="true">3</span><span><strong>Empty slot</strong> that moves as cars are called</span></li>
-                  <li><span class="legend-num" aria-hidden="true">4</span><span><strong>Control panel</strong> with card or code entry</span></li>
-                </ol>
-              </figcaption>
-            </figure>
+          <div class="model-grid">
+<article class="model-card">
+<header class="model-head">
+<p class="model-kicker">Puzzle · on-ground</p>
+<h4>Mechanical Puzzle on Ground</h4>
+<p>On-ground mechanical puzzle parking in 2, 3, 4 and 5 levels, for 3 to 29 cars. The sheet covers the plan, front elevation and side elevation.</p>
+</header>
+<div class="model-body-grid">
+<figure class="model-figure">
+<img src="/images/datasheet-puzzle-on-ground.webp" width="1400" height="578" loading="lazy" decoding="async" alt="CAD front, side and plan views of the Mechanical Puzzle on Ground, with overall width marked C, depth A and height B.">
+<figcaption>Plan, front elevation and side elevation from the client data sheet.</figcaption>
+</figure>
+<div class="model-side">
+<dl class="spec-table">
+<div><dt>Levels</dt><dd>2, 3, 4 or 5</dd></div>
+<div><dt>Cars</dt><dd>3 to 29</dd></div>
+<div><dt>Depth A</dt><dd>6100 mm</dd></div>
+<div><dt>Width C</dt><dd>5070 to 20070 mm</dd></div>
+</dl>
+</div>
+</div>
+<div class="table-grid">
+<div class="table-scroll" role="region" aria-label="2 Level Mech. Puzzle size table" tabindex="0">
+<table class="data-table">
+<caption>2 Level Mech. Puzzle</caption>
+<thead><tr><th scope="col">Cars</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">SUV</th><th scope="col">Sedan</th></tr></thead>
+<tbody>
+<tr><td>3</td><td>6100</td><td>3855</td><td>5070</td><td>1</td><td>2</td></tr>
+<tr><td>5</td><td>6100</td><td>3855</td><td>7570</td><td>2</td><td>3</td></tr>
+<tr><td>7</td><td>6100</td><td>3855</td><td>10070</td><td>3</td><td>4</td></tr>
+<tr><td>9</td><td>6100</td><td>3855</td><td>12570</td><td>4</td><td>5</td></tr>
+<tr><td>11</td><td>6100</td><td>3855</td><td>15070</td><td>5</td><td>6</td></tr>
+<tr><td>13</td><td>6100</td><td>3855</td><td>17570</td><td>6</td><td>7</td></tr>
+<tr><td>15</td><td>6100</td><td>3855</td><td>20070</td><td>7</td><td>8</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-scroll" role="region" aria-label="3 Level Mech. Puzzle size table" tabindex="0">
+<table class="data-table">
+<caption>3 Level Mech. Puzzle</caption>
+<thead><tr><th scope="col">Cars</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">SUV</th><th scope="col">Sedan</th></tr></thead>
+<tbody>
+<tr><td>4</td><td>6100</td><td>5650</td><td>5070</td><td>1</td><td>3</td></tr>
+<tr><td>7</td><td>6100</td><td>5650</td><td>7570</td><td>2</td><td>5</td></tr>
+<tr><td>10</td><td>6100</td><td>5650</td><td>10070</td><td>3</td><td>7</td></tr>
+<tr><td>13</td><td>6100</td><td>5650</td><td>12570</td><td>4</td><td>9</td></tr>
+<tr><td>16</td><td>6100</td><td>5650</td><td>15070</td><td>5</td><td>11</td></tr>
+<tr><td>19</td><td>6100</td><td>5650</td><td>17570</td><td>6</td><td>13</td></tr>
+<tr><td>22</td><td>6100</td><td>5650</td><td>20070</td><td>7</td><td>15</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-scroll" role="region" aria-label="4 Level Mech. Puzzle size table" tabindex="0">
+<table class="data-table">
+<caption>4 Level Mech. Puzzle</caption>
+<thead><tr><th scope="col">Cars</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">SUV</th><th scope="col">Sedan</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>6100</td><td>7500</td><td>5070</td><td>1</td><td>4</td></tr>
+<tr><td>9</td><td>6100</td><td>7500</td><td>7570</td><td>2</td><td>7</td></tr>
+<tr><td>13</td><td>6100</td><td>7500</td><td>10070</td><td>3</td><td>10</td></tr>
+<tr><td>17</td><td>6100</td><td>7500</td><td>12570</td><td>4</td><td>13</td></tr>
+<tr><td>21</td><td>6100</td><td>7500</td><td>15070</td><td>5</td><td>16</td></tr>
+<tr><td>25</td><td>6100</td><td>7500</td><td>17570</td><td>6</td><td>19</td></tr>
+<tr><td>29</td><td>6100</td><td>7500</td><td>20070</td><td>7</td><td>22</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-scroll" role="region" aria-label="5 Level Mech. Puzzle size table" tabindex="0">
+<table class="data-table">
+<caption>5 Level Mech. Puzzle</caption>
+<thead><tr><th scope="col">Cars</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">SUV</th><th scope="col">Sedan</th></tr></thead>
+<tbody>
+<tr><td>4</td><td>6100</td><td>9250</td><td>5070</td><td>1</td><td>3</td></tr>
+<tr><td>7</td><td>6100</td><td>9250</td><td>7570</td><td>2</td><td>5</td></tr>
+<tr><td>10</td><td>6100</td><td>9250</td><td>10070</td><td>3</td><td>7</td></tr>
+<tr><td>13</td><td>6100</td><td>9250</td><td>12570</td><td>4</td><td>9</td></tr>
+<tr><td>16</td><td>6100</td><td>9250</td><td>15070</td><td>5</td><td>11</td></tr>
+<tr><td>19</td><td>6100</td><td>9250</td><td>17570</td><td>6</td><td>13</td></tr>
+<tr><td>22</td><td>6100</td><td>9250</td><td>20070</td><td>7</td><td>15</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<p class="table-legend">A = depth (mm) · B = overall height (mm) · C = overall width (mm). Dimensions as marked on the drawing. SUV and Sedan columns show the car split for each row.</p>
+</article>
+<article class="model-card">
+<header class="model-head">
+<p class="model-kicker">Puzzle · pit type · −1 level</p>
+<h4>Pit Type Mechanical Puzzle — −1 Level</h4>
+<p>One level below ground with 2, 3, 4 or 5 levels above ground, for 5 to 44 cars. The drawing marks A, B, C and D; each combination has its own table.</p>
+</header>
+<div class="model-body-grid">
+<figure class="model-figure">
+<img src="/images/datasheet-puzzle-pit-minus1.webp" width="1400" height="1174" loading="lazy" decoding="async" alt="CAD plan and section of the Pit Type Mechanical Puzzle with one level below ground, marking A, B, C and D dimensions.">
+<figcaption>Plan and section from the client data sheet.</figcaption>
+</figure>
+<div class="model-side">
+<dl class="spec-table">
+<div><dt>Levels</dt><dd>−1 with +2, +3, +4 or +5</dd></div>
+<div><dt>Cars</dt><dd>5 to 44</dd></div>
+<div><dt>Depth A</dt><dd>6300 mm</dd></div>
+<div><dt>Pit depth D</dt><dd>2500 mm</dd></div>
+</dl>
+</div>
+</div>
+<div class="table-grid">
+<div class="table-scroll" role="region" aria-label="Pit Type Mech. Puzzle (−1 and +2) size table" tabindex="0">
+<table class="data-table">
+<caption>Pit Type Mech. Puzzle (−1 and +2)</caption>
+<thead><tr><th scope="col">Cars</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">D</th><th scope="col">SUV</th><th scope="col">Sedan</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>6300</td><td>4200</td><td>5300</td><td>2500</td><td>1</td><td>4</td></tr>
+<tr><td>8</td><td>6300</td><td>4200</td><td>7800</td><td>2500</td><td>2</td><td>6</td></tr>
+<tr><td>11</td><td>6300</td><td>4200</td><td>10300</td><td>2500</td><td>3</td><td>8</td></tr>
+<tr><td>14</td><td>6300</td><td>4200</td><td>12800</td><td>2500</td><td>4</td><td>10</td></tr>
+<tr><td>17</td><td>6300</td><td>4200</td><td>15300</td><td>2500</td><td>5</td><td>12</td></tr>
+<tr><td>20</td><td>6300</td><td>4200</td><td>17800</td><td>2500</td><td>6</td><td>14</td></tr>
+<tr><td>23</td><td>6300</td><td>4200</td><td>20300</td><td>2500</td><td>7</td><td>16</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-scroll" role="region" aria-label="Pit Type Mech. Puzzle (−1 and +3) size table" tabindex="0">
+<table class="data-table">
+<caption>Pit Type Mech. Puzzle (−1 and +3)</caption>
+<thead><tr><th scope="col">Cars</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">D</th><th scope="col">SUV</th><th scope="col">Sedan</th></tr></thead>
+<tbody>
+<tr><td>6</td><td>6300</td><td>6200</td><td>5300</td><td>2500</td><td>1</td><td>5</td></tr>
+<tr><td>10</td><td>6300</td><td>6200</td><td>7800</td><td>2500</td><td>2</td><td>8</td></tr>
+<tr><td>14</td><td>6300</td><td>6200</td><td>10300</td><td>2500</td><td>3</td><td>11</td></tr>
+<tr><td>18</td><td>6300</td><td>6200</td><td>12800</td><td>2500</td><td>4</td><td>14</td></tr>
+<tr><td>22</td><td>6300</td><td>6200</td><td>15300</td><td>2500</td><td>5</td><td>17</td></tr>
+<tr><td>26</td><td>6300</td><td>6200</td><td>17800</td><td>2500</td><td>6</td><td>20</td></tr>
+<tr><td>30</td><td>6300</td><td>6200</td><td>20300</td><td>2500</td><td>7</td><td>23</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-scroll" role="region" aria-label="Pit Type Mech. Puzzle (−1 and +4) size table" tabindex="0">
+<table class="data-table">
+<caption>Pit Type Mech. Puzzle (−1 and +4)</caption>
+<thead><tr><th scope="col">Cars</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">D</th><th scope="col">SUV</th><th scope="col">Sedan</th></tr></thead>
+<tbody>
+<tr><td>7</td><td>6300</td><td>8200</td><td>5300</td><td>2500</td><td>1</td><td>6</td></tr>
+<tr><td>12</td><td>6300</td><td>8200</td><td>7800</td><td>2500</td><td>2</td><td>10</td></tr>
+<tr><td>17</td><td>6300</td><td>8200</td><td>10300</td><td>2500</td><td>3</td><td>14</td></tr>
+<tr><td>22</td><td>6300</td><td>8200</td><td>12800</td><td>2500</td><td>4</td><td>18</td></tr>
+<tr><td>27</td><td>6300</td><td>8200</td><td>15300</td><td>2500</td><td>5</td><td>22</td></tr>
+<tr><td>32</td><td>6300</td><td>8200</td><td>17800</td><td>2500</td><td>6</td><td>26</td></tr>
+<tr><td>37</td><td>6300</td><td>8200</td><td>20300</td><td>2500</td><td>7</td><td>30</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-scroll" role="region" aria-label="Pit Type Mech. Puzzle (−1 and +5) size table" tabindex="0">
+<table class="data-table">
+<caption>Pit Type Mech. Puzzle (−1 and +5)</caption>
+<thead><tr><th scope="col">Cars</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">D</th><th scope="col">SUV</th><th scope="col">Sedan</th></tr></thead>
+<tbody>
+<tr><td>8</td><td>6300</td><td>10200</td><td>5300</td><td>2500</td><td>1</td><td>7</td></tr>
+<tr><td>14</td><td>6300</td><td>10200</td><td>7800</td><td>2500</td><td>2</td><td>12</td></tr>
+<tr><td>20</td><td>6300</td><td>10200</td><td>10300</td><td>2500</td><td>3</td><td>17</td></tr>
+<tr><td>26</td><td>6300</td><td>10200</td><td>12800</td><td>2500</td><td>4</td><td>22</td></tr>
+<tr><td>32</td><td>6300</td><td>10200</td><td>15300</td><td>2500</td><td>5</td><td>27</td></tr>
+<tr><td>38</td><td>6300</td><td>10200</td><td>17800</td><td>2500</td><td>6</td><td>32</td></tr>
+<tr><td>44</td><td>6300</td><td>10200</td><td>20300</td><td>2500</td><td>7</td><td>37</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<p class="table-legend">A = depth (mm) · B = height above ground (mm) · C = overall width (mm) · D = pit depth (mm). Dimensions as marked on the drawing. SUV and Sedan columns show the car split for each row.</p>
+</article>
+<article class="model-card">
+<header class="model-head">
+<p class="model-kicker">Puzzle · pit type · −2 levels</p>
+<h4>Pit Type Mechanical Puzzle — −2 Levels</h4>
+<p>Two levels below ground with 3, 4 or 5 levels above ground, for 8 to 52 cars. The drawing marks A, B, C and D; each combination has its own table.</p>
+</header>
+<div class="model-body-grid">
+<figure class="model-figure">
+<img src="/images/datasheet-puzzle-pit-minus2.webp" width="1400" height="1203" loading="lazy" decoding="async" alt="CAD plan and section of the Pit Type Mechanical Puzzle with two levels below ground, marking A, B, C and D dimensions.">
+<figcaption>Plan and section from the client data sheet.</figcaption>
+</figure>
+<div class="model-side">
+<dl class="spec-table">
+<div><dt>Levels</dt><dd>−2 with +3, +4 or +5</dd></div>
+<div><dt>Cars</dt><dd>8 to 52</dd></div>
+<div><dt>Depth A</dt><dd>6300 mm</dd></div>
+<div><dt>Pit depth D</dt><dd>4500 mm</dd></div>
+</dl>
+</div>
+</div>
+<div class="table-grid">
+<div class="table-scroll" role="region" aria-label="Pit Type Mech. Puzzle (−2 and +3) size table" tabindex="0">
+<table class="data-table">
+<caption>Pit Type Mech. Puzzle (−2 and +3)</caption>
+<thead><tr><th scope="col">Cars</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">D</th><th scope="col">SUV</th><th scope="col">Sedan</th></tr></thead>
+<tbody>
+<tr><td>8</td><td>6300</td><td>6200</td><td>5300</td><td>4500</td><td>1</td><td>7</td></tr>
+<tr><td>13</td><td>6300</td><td>6200</td><td>7800</td><td>4500</td><td>2</td><td>11</td></tr>
+<tr><td>18</td><td>6300</td><td>6200</td><td>10300</td><td>4500</td><td>3</td><td>15</td></tr>
+<tr><td>23</td><td>6300</td><td>6200</td><td>12800</td><td>4500</td><td>4</td><td>19</td></tr>
+<tr><td>28</td><td>6300</td><td>6200</td><td>15300</td><td>4500</td><td>5</td><td>23</td></tr>
+<tr><td>33</td><td>6300</td><td>6200</td><td>17800</td><td>4500</td><td>6</td><td>27</td></tr>
+<tr><td>38</td><td>6300</td><td>6200</td><td>20300</td><td>4500</td><td>7</td><td>31</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-scroll" role="region" aria-label="Pit Type Mech. Puzzle (−2 and +4) size table" tabindex="0">
+<table class="data-table">
+<caption>Pit Type Mech. Puzzle (−2 and +4)</caption>
+<thead><tr><th scope="col">Cars</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">D</th><th scope="col">SUV</th><th scope="col">Sedan</th></tr></thead>
+<tbody>
+<tr><td>9</td><td>6300</td><td>8200</td><td>5300</td><td>4500</td><td>1</td><td>8</td></tr>
+<tr><td>15</td><td>6300</td><td>8200</td><td>7800</td><td>4500</td><td>2</td><td>13</td></tr>
+<tr><td>21</td><td>6300</td><td>8200</td><td>10300</td><td>4500</td><td>3</td><td>18</td></tr>
+<tr><td>27</td><td>6300</td><td>8200</td><td>12800</td><td>4500</td><td>4</td><td>23</td></tr>
+<tr><td>33</td><td>6300</td><td>8200</td><td>15300</td><td>4500</td><td>5</td><td>28</td></tr>
+<tr><td>39</td><td>6300</td><td>8200</td><td>17800</td><td>4500</td><td>6</td><td>33</td></tr>
+<tr><td>45</td><td>6300</td><td>8200</td><td>20300</td><td>4500</td><td>7</td><td>38</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-scroll" role="region" aria-label="Pit Type Mech. Puzzle (−2 and +5) size table" tabindex="0">
+<table class="data-table">
+<caption>Pit Type Mech. Puzzle (−2 and +5)</caption>
+<thead><tr><th scope="col">Cars</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">D</th><th scope="col">SUV</th><th scope="col">Sedan</th></tr></thead>
+<tbody>
+<tr><td>10</td><td>6300</td><td>10200</td><td>5300</td><td>4500</td><td>1</td><td>9</td></tr>
+<tr><td>17</td><td>6300</td><td>10200</td><td>7800</td><td>4500</td><td>2</td><td>15</td></tr>
+<tr><td>24</td><td>6300</td><td>10200</td><td>10300</td><td>4500</td><td>3</td><td>21</td></tr>
+<tr><td>31</td><td>6300</td><td>10200</td><td>12800</td><td>4500</td><td>4</td><td>27</td></tr>
+<tr><td>38</td><td>6300</td><td>10200</td><td>15300</td><td>4500</td><td>5</td><td>33</td></tr>
+<tr><td>45</td><td>6300</td><td>10200</td><td>17800</td><td>4500</td><td>6</td><td>39</td></tr>
+<tr><td>52</td><td>6300</td><td>10200</td><td>20300</td><td>4500</td><td>7</td><td>45</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<p class="table-legend">A = depth (mm) · B = height above ground (mm) · C = overall width (mm) · D = pit depth (mm). Dimensions as marked on the drawing. SUV and Sedan columns show the car split for each row.</p>
+</article>
+<article class="model-card">
+<header class="model-head">
+<p class="model-kicker">Puzzle · pit type · hydraulic</p>
+<h4>Pit Type – 3 Level Hydraulic Puzzle</h4>
+<p>A three-level hydraulic puzzle with a pit, for 5 to 23 cars. The table lists sizes in 3-car steps from 5 to 23 cars.</p>
+</header>
+<div class="model-body-grid">
+<figure class="model-figure">
+<img src="/images/datasheet-puzzle-hydraulic.webp" width="1400" height="620" loading="lazy" decoding="async" alt="CAD section and front elevation of the Pit Type 3 Level Hydraulic Puzzle, marking A, B, C and D dimensions.">
+<figcaption>Section and front elevation from the client data sheet.</figcaption>
+</figure>
+<div class="model-side">
+<dl class="spec-table">
+<div><dt>Levels</dt><dd>3</dd></div>
+<div><dt>Cars</dt><dd>5 to 23</dd></div>
+<div><dt>Depth A</dt><dd>5800 mm</dd></div>
+<div><dt>Height B</dt><dd>4000 mm</dd></div>
+</dl>
+</div>
+</div>
+<div class="table-grid">
+<div class="table-scroll" role="region" aria-label="Pit Type – 3 Level Hydraulic Puzzle size table" tabindex="0">
+<table class="data-table">
+<caption>Pit Type – 3 Level Hydraulic Puzzle</caption>
+<thead><tr><th scope="col">Cars</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">D</th><th scope="col">SUV</th><th scope="col">Sedan</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>5800</td><td>4000</td><td>5300</td><td>2300</td><td>1</td><td>4</td></tr>
+<tr><td>8</td><td>5800</td><td>4000</td><td>7800</td><td>2300</td><td>2</td><td>6</td></tr>
+<tr><td>11</td><td>5800</td><td>4000</td><td>10300</td><td>2300</td><td>3</td><td>8</td></tr>
+<tr><td>14</td><td>5800</td><td>4000</td><td>12800</td><td>2300</td><td>4</td><td>10</td></tr>
+<tr><td>17</td><td>5800</td><td>4000</td><td>15300</td><td>2300</td><td>5</td><td>12</td></tr>
+<tr><td>20</td><td>5800</td><td>4000</td><td>17800</td><td>2300</td><td>6</td><td>14</td></tr>
+<tr><td>23</td><td>5800</td><td>4000</td><td>20300</td><td>2300</td><td>7</td><td>16</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<p class="table-legend">A = depth (mm) · B = height above ground (mm) · C = overall width (mm) · D = pit depth (mm). Dimensions as marked on the drawing. SUV and Sedan columns show the car split for each row.</p>
+</article>
+<article class="model-card">
+<header class="model-head">
+<p class="model-kicker">Puzzle · back to back</p>
+<h4>Back to Back Puzzle Parking</h4>
+<p>Two rows of puzzle parking placed back to back in 3, 4 or 5 levels, for 8 to 72 cars. The drawing marks A, B and C.</p>
+</header>
+<div class="model-body-grid">
+<figure class="model-figure">
+<img src="/images/datasheet-puzzle-back-to-back.webp" width="1400" height="687" loading="lazy" decoding="async" alt="CAD side and front views of Back to Back Puzzle Parking, marking A, B and C dimensions.">
+<figcaption>Side view and front view from the client data sheet.</figcaption>
+</figure>
+<div class="model-side">
+<dl class="spec-table">
+<div><dt>Levels</dt><dd>3, 4 or 5</dd></div>
+<div><dt>Cars</dt><dd>8 to 72</dd></div>
+<div><dt>Depth A</dt><dd>12400 mm</dd></div>
+<div><dt>Width C</dt><dd>5300 to 20300 mm</dd></div>
+</dl>
+</div>
+</div>
+<div class="table-grid">
+<div class="table-scroll" role="region" aria-label="3 Level Back to Back Mechanical Puzzle size table" tabindex="0">
+<table class="data-table">
+<caption>3 Level Back to Back Mechanical Puzzle</caption>
+<thead><tr><th scope="col">Cars</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">SUV</th><th scope="col">Sedan</th></tr></thead>
+<tbody>
+<tr><td>8</td><td>12400</td><td>6300</td><td>5300</td><td>2</td><td>6</td></tr>
+<tr><td>14</td><td>12400</td><td>6300</td><td>7800</td><td>4</td><td>10</td></tr>
+<tr><td>20</td><td>12400</td><td>6300</td><td>10300</td><td>6</td><td>14</td></tr>
+<tr><td>26</td><td>12400</td><td>6300</td><td>12800</td><td>8</td><td>18</td></tr>
+<tr><td>32</td><td>12400</td><td>6300</td><td>15300</td><td>10</td><td>22</td></tr>
+<tr><td>38</td><td>12400</td><td>6300</td><td>17800</td><td>12</td><td>26</td></tr>
+<tr><td>44</td><td>12400</td><td>6300</td><td>20300</td><td>14</td><td>30</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-scroll" role="region" aria-label="4 Level Back to Back Mechanical Puzzle size table" tabindex="0">
+<table class="data-table">
+<caption>4 Level Back to Back Mechanical Puzzle</caption>
+<thead><tr><th scope="col">Cars</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">SUV</th><th scope="col">Sedan</th></tr></thead>
+<tbody>
+<tr><td>10</td><td>12400</td><td>8300</td><td>5300</td><td>2</td><td>8</td></tr>
+<tr><td>18</td><td>12400</td><td>8300</td><td>7800</td><td>4</td><td>14</td></tr>
+<tr><td>26</td><td>12400</td><td>8300</td><td>10300</td><td>6</td><td>20</td></tr>
+<tr><td>34</td><td>12400</td><td>8300</td><td>12800</td><td>8</td><td>26</td></tr>
+<tr><td>42</td><td>12400</td><td>8300</td><td>15300</td><td>10</td><td>32</td></tr>
+<tr><td>50</td><td>12400</td><td>8300</td><td>17800</td><td>12</td><td>38</td></tr>
+<tr><td>58</td><td>12400</td><td>8300</td><td>20300</td><td>14</td><td>44</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-scroll" role="region" aria-label="5 Level Back to Back Mechanical Puzzle size table" tabindex="0">
+<table class="data-table">
+<caption>5 Level Back to Back Mechanical Puzzle</caption>
+<thead><tr><th scope="col">Cars</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">SUV</th><th scope="col">Sedan</th></tr></thead>
+<tbody>
+<tr><td>12</td><td>12400</td><td>10300</td><td>5300</td><td>2</td><td>10</td></tr>
+<tr><td>22</td><td>12400</td><td>10300</td><td>7800</td><td>4</td><td>18</td></tr>
+<tr><td>32</td><td>12400</td><td>10300</td><td>10300</td><td>6</td><td>26</td></tr>
+<tr><td>42</td><td>12400</td><td>10300</td><td>12800</td><td>8</td><td>34</td></tr>
+<tr><td>52</td><td>12400</td><td>10300</td><td>15300</td><td>10</td><td>42</td></tr>
+<tr><td>62</td><td>12400</td><td>10300</td><td>17800</td><td>12</td><td>50</td></tr>
+<tr><td>72</td><td>12400</td><td>10300</td><td>20300</td><td>14</td><td>58</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<p class="table-legend">A = overall depth of the two back-to-back rows (mm) · B = height (mm) · C = overall width (mm). Dimensions as marked on the drawing. SUV and Sedan columns show the car split for each row.</p>
+</article>
           </div>
-
-          <div class="design-details">
-            <div>
-              <h4>How it works</h4>
-              <ol class="steps">
-                <li>Enter your slot number or tap your card at the control panel.</li>
-                <li>The ground pallets slide sideways to open a path below your car.</li>
-                <li>Your pallet lowers to ground level.</li>
-                <li>Drive out. The system is ready for the next car.</li>
-              </ol>
-            </div>
-            <div>
-              <h4>Typical specifications</h4>
-              <dl class="spec-table">
-                <div><dt>Capacity</dt><dd>Bays × levels − (levels − 1). 4 bays × 3 levels = 10 cars</dd></div>
-                <div><dt>Levels</dt><dd>On-ground type up to 6 levels. Pit type from −2 to +6 levels</dd></div>
-                <div><dt>Bay size</dt><dd>2.5 m wide × 5.5 m deep</dd></div>
-                <div><dt>Height per level</dt><dd>About 2.0 m (sedan) to 2.2 m (SUV)</dd></div>
-                <div><dt>Car size</dt><dd>Up to 5.0 m × 1.9 m, 2,000 kg</dd></div>
-                <div><dt>Retrieval time</dt><dd>1 to 2 minutes</dd></div>
-                <div><dt>Drive</dt><dd>Electric motors, chain or wire rope, PLC control</dd></div>
-              </dl>
-              <p class="design-note">Typical values. We confirm the exact sizes after a site survey.</p>
-            </div>
-            <div>
-              <h4>Best for</h4>
-              <ul class="check-list">
-                <li>Housing societies</li>
-                <li>Malls and mixed-use towers</li>
-                <li>Basements and stilts with many cars to park</li>
-              </ul>
-              <h4>Your site needs</h4>
-              <ul class="check-list">
-                <li>Level ground or a pit</li>
-                <li>A three-phase power supply</li>
-                <li>A driveway of at least 6 m in front</li>
-              </ul>
-            </div>
-          </div>
+          <p class="design-note">Dimensions in millimetres, as marked on the client data sheets. The final layout is confirmed after a site survey.</p>
         </div>
 
         <!-- 03 Tower ---------------------------------------------------- -->
         <div class="design-panel" role="tabpanel" id="design-tower" aria-labelledby="tab-tower" tabindex="0">
           <div class="design-intro">
             <div>
-              <p class="design-tag">Automated · vertical</p>
+              <p class="design-tag">RCC tower parking</p>
               <h3>Tower parking system</h3>
-              <p>A lift in the middle carries each car up to a rack on the left or right. The tower parking system gives the most cars on the smallest footprint, which suits tight city plots.</p>
+              <p>Two tower parking drawings from the client data sheets: RCC Type with three bays across a 7300 × 6350 mm pit, and RCC Type 2×2 with four car bays around the central lift in a 11770 × 6480 mm pit.</p>
               <p class="design-more"><a class="link-cta" href="/tower-parking-system/">Tower parking system details</a></p>
             </div>
             <dl class="quick-facts">
-              <div><dt>Cars per tower</dt><dd>20 to 70</dd></div>
-              <div><dt>Footprint</dt><dd>6.4 × 5.6 m</dd></div>
-              <div><dt>Retrieval</dt><dd>1.5–2.5 min</dd></div>
+              <div><dt>Models</dt><dd>2</dd></div>
+              <div><dt>Car length</dt><dd>5300 mm</dd></div>
+              <div><dt>Bay width</dt><dd>2200–2250 mm</dd></div>
             </dl>
           </div>
-
-          <div class="drawings">
-            <figure class="drawing">
-              <div class="drawing-head"><span>Fig. 1 · Front section</span><span>Typical, not to scale</span></div>
-              <div class="drawing-canvas">
-                <svg class="dw" viewBox="0 0 480 320" role="img" aria-labelledby="tower-f1">
-                  <title id="tower-f1">Front section of a tower parking system. A central lift shaft has storage racks on both sides and a machine room on top. The lift carriage moves a car into a free rack on the right.</title>
-                  <rect class="grid" width="480" height="320" fill="url(#bp-grid)"/>
-                  <rect x="100" y="286" width="280" height="10" fill="url(#hatch)"/>
-                  <path class="g" d="M100 286H380"/>
-                  <path class="s" d="M144 70V286M336 70V286M207 40V286M273 40V286"/>
-                  <path class="s s-bold" d="M144 70H336"/>
-                  <rect class="box" x="207" y="40" width="66" height="30"/>
-                  <circle class="s" cx="240" cy="55" r="8"/>
-                  <path class="s dash" d="M211 70V286M269 70V286"/>
-                  <g class="p">
-                    <rect x="148" y="282" width="55" height="4"/>
-                    <rect x="148" y="228" width="55" height="4"/>
-                    <rect x="148" y="174" width="55" height="4"/>
-                    <rect x="148" y="120" width="55" height="4"/>
-                    <rect x="277" y="282" width="55" height="4"/>
-                    <rect x="277" y="228" width="55" height="4"/>
-                    <rect x="277" y="174" width="55" height="4"/>
-                    <rect x="277" y="120" width="55" height="4"/>
-                  </g>
-                  <use href="#car" x="148" y="263" width="55" height="19"/>
-                  <use href="#car" x="148" y="209" width="55" height="19"/>
-                  <use href="#car" x="148" y="155" width="55" height="19"/>
-                  <use href="#car" x="148" y="101" width="55" height="19"/>
-                  <use href="#car" x="277" y="263" width="55" height="19"/>
-                  <use href="#car" x="277" y="155" width="55" height="19"/>
-                  <use href="#car" x="277" y="101" width="55" height="19"/>
-                  <rect class="box" x="213" y="280" width="54" height="6"/>
-                  <g class="a">
-                    <rect x="211" y="228" width="58" height="4"/>
-                    <use href="#car" x="212" y="209" width="55" height="19"/>
-                  </g>
-                  <path class="a-s" d="M268 219H302M296 213l6 6-6 6"/>
-                  <path class="a-s" d="M226 96V198M220 104l6-8 6 8M220 190l6 8 6-8"/>
-                  <path class="s" d="M346 118V82M340 88l6-6 6 6"/>
-                  <text class="t" x="356" y="96">more levels</text>
-                  <text class="t" x="356" y="112">as needed</text>
-                  <path class="dim" d="M144 304H336M144 298v12M207 298v12M273 298v12M336 298v12"/>
-                  <text class="t" x="175.5" y="318" text-anchor="middle">2.1 m</text>
-                  <text class="t" x="240" y="318" text-anchor="middle">2.2 m</text>
-                  <text class="t" x="304.5" y="318" text-anchor="middle">2.1 m</text>
-                  <path class="dim" d="M380 232V286M374 232h12M374 286h12"/>
-                  <text class="t" x="392" y="264">1.8 m</text>
-                  <g class="mk"><circle cx="254" cy="150" r="12"/><text x="254" y="154.5">1</text></g>
-                  <g class="mk"><circle cx="360" cy="152" r="12"/><text x="360" y="156.5">2</text></g>
-                  <g class="mk"><circle cx="300" cy="55" r="12"/><text x="300" y="59.5">3</text></g>
-                  <g class="mk"><circle cx="240" cy="258" r="12"/><text x="240" y="262.5">4</text></g>
-                </svg>
-              </div>
-              <figcaption>
-                <ol class="legend">
-                  <li><span class="legend-num" aria-hidden="true">1</span><span><strong>Lift shaft</strong> with carriage</span></li>
-                  <li><span class="legend-num" aria-hidden="true">2</span><span><strong>Storage racks</strong> on both sides</span></li>
-                  <li><span class="legend-num" aria-hidden="true">3</span><span><strong>Machine room</strong> with hoist motor</span></li>
-                  <li><span class="legend-num" aria-hidden="true">4</span><span><strong>Entry level</strong> with turntable</span></li>
-                </ol>
-              </figcaption>
-            </figure>
-
-            <figure class="drawing">
-              <div class="drawing-head"><span>Fig. 2 · Entry level plan</span><span>Typical, not to scale</span></div>
-              <div class="drawing-canvas">
-                <svg class="dw" viewBox="0 0 480 320" role="img" aria-labelledby="tower-f2">
-                  <title id="tower-f2">Entry level plan of the tower, about 6.4 by 5.6 metres. The lift carriage sits between two storage bays and moves cars sideways into them. Cars enter through a door at the front, with a turntable outside.</title>
-                  <rect class="grid" width="480" height="320" fill="url(#bp-grid)"/>
-                  <rect class="s s-bold" x="125" y="44" width="230" height="190"/>
-                  <path class="s" d="M201 44V234M280 44V234"/>
-                  <g class="p">
-                    <rect x="129" y="52" width="68" height="166"/>
-                    <rect x="284" y="52" width="67" height="166"/>
-                  </g>
-                  <use href="#car-top" x="135" y="62" width="56" height="145"/>
-                  <use href="#car-top" x="289" y="62" width="56" height="145"/>
-                  <rect class="a-s" x="205" y="50" width="71" height="170"/>
-                  <use class="a" href="#car-top" x="212.5" y="62" width="56" height="145"/>
-                  <path class="a-s" d="M150 226H330M156 220l-6 6 6 6M324 220l6 6-6 6"/>
-                  <path class="a-s" style="stroke-width: 4" d="M207 234H274"/>
-                  <circle class="s dash" cx="240" cy="276" r="24"/>
-                  <path class="s" d="M240 312V246M234 252l6-6 6 6"/>
-                  <path class="dim" d="M125 30H355M125 25v10M201 25v10M280 25v10M355 25v10"/>
-                  <text class="t" x="163" y="20" text-anchor="middle">2.1 m</text>
-                  <text class="t" x="240.5" y="20" text-anchor="middle">2.2 m</text>
-                  <text class="t" x="317.5" y="20" text-anchor="middle">2.1 m</text>
-                  <path class="dim" d="M95 44V234M89 44h12M89 234h12"/>
-                  <text class="t" transform="translate(87 139) rotate(-90)" text-anchor="middle">5.6 m</text>
-                  <g class="mk"><circle cx="240" cy="134" r="12"/><text x="240" y="138.5">1</text></g>
-                  <g class="mk"><circle cx="163" cy="134" r="12"/><text x="163" y="138.5">2</text></g>
-                  <g class="mk"><circle cx="372" cy="226" r="12"/><text x="372" y="230.5">3</text></g>
-                  <g class="mk"><circle cx="300" cy="276" r="12"/><text x="300" y="280.5">4</text></g>
-                </svg>
-              </div>
-              <figcaption>
-                <ol class="legend">
-                  <li><span class="legend-num" aria-hidden="true">1</span><span><strong>Lift carriage</strong> carrying a car</span></li>
-                  <li><span class="legend-num" aria-hidden="true">2</span><span><strong>Storage bay</strong>, one each side</span></li>
-                  <li><span class="legend-num" aria-hidden="true">3</span><span><strong>Side transfer</strong> into the racks</span></li>
-                  <li><span class="legend-num" aria-hidden="true">4</span><span><strong>Entry door and turntable</strong>, so you drive out forwards</span></li>
-                </ol>
-              </figcaption>
-            </figure>
+          <div class="model-grid is-pair">
+<article class="model-card">
+<header class="model-head">
+<p class="model-kicker">Tower · RCC type</p>
+<h4>Tower Parking — RCC Type</h4>
+<p>Plan drawing titled “Parking Tower”: a central lift bay between two car bays. The overall pit shown on the drawing is 7300 mm × 6350 mm.</p>
+</header>
+<div class="model-body-grid">
+<figure class="model-figure">
+<img src="/images/datasheet-tower-rcc.webp" width="1400" height="961" loading="lazy" decoding="async" alt="CAD plan of the RCC type Parking Tower with a 7300 mm by 6350 mm pit, three 2250 mm bays and 5300 mm car length.">
+<figcaption>Plan from the client data sheet.</figcaption>
+</figure>
+<div class="model-side">
+<dl class="spec-table">
+<div><dt>Overall pit</dt><dd>7300 mm × 6350 mm</dd></div>
+<div><dt>Layout</dt><dd>One central lift bay between two car bays — three bays across</dd></div>
+<div><dt>Bay width</dt><dd>2250 mm each</dd></div>
+<div><dt>Car length</dt><dd>5300 mm</dd></div>
+</dl>
+</div>
+</div>
+</article>
+<article class="model-card">
+<header class="model-head">
+<p class="model-kicker">Tower · RCC type · 2×2</p>
+<h4>Tower Parking — RCC Type 2×2</h4>
+<p>Plan drawing with four car bays around the central lift — two bays on the left and two on the right. The overall pit shown is 11770 mm × 6480 mm.</p>
+</header>
+<div class="model-body-grid">
+<figure class="model-figure">
+<img src="/images/datasheet-tower-rcc-2x2.webp" width="1400" height="968" loading="lazy" decoding="async" alt="CAD plan of the RCC Type 2x2 Parking Tower with a 11770 mm by 6480 mm pit and four 2200 mm car bays around the central lift.">
+<figcaption>Plan from the client data sheet.</figcaption>
+</figure>
+<div class="model-side">
+<dl class="spec-table">
+<div><dt>Overall pit</dt><dd>11770 mm × 6480 mm</dd></div>
+<div><dt>Width across</dt><dd>324 + 1950 + 1995 + 3233 + 1995 + 1950 + 324 mm</dd></div>
+<div><dt>Depth</dt><dd>3240 + 3240 mm = 6480 mm</dd></div>
+<div><dt>Car bays</dt><dd>Four — two each side of the central lift, each 2200 mm wide</dd></div>
+<div><dt>Car length</dt><dd>5300 mm</dd></div>
+</dl>
+</div>
+</div>
+</article>
           </div>
-
-          <div class="design-details">
-            <div>
-              <h4>How it works</h4>
-              <ol class="steps">
-                <li>Drive into the entry bay, stop at the marked position and walk out.</li>
-                <li>The lift rises to a level with a free rack.</li>
-                <li>A transfer device moves the car into the rack on the left or right.</li>
-                <li>On recall, the car comes down and the turntable faces it towards the exit.</li>
-              </ol>
-            </div>
-            <div>
-              <h4>Typical specifications</h4>
-              <dl class="spec-table">
-                <div><dt>Capacity</dt><dd>20 to 70 cars per tower, 2 per level</dd></div>
-                <div><dt>Footprint</dt><dd>About 6.4 m × 5.6 m</dd></div>
-                <div><dt>Structure</dt><dd>RCC (reinforced cement concrete) or M.S. (mild steel) structure</dd></div>
-                <div><dt>Height per level</dt><dd>About 1.8 m</dd></div>
-                <div><dt>Car size</dt><dd>Up to 5.0 m × 1.9 m, 2,000 kg</dd></div>
-                <div><dt>Retrieval time</dt><dd>1.5 to 2.5 minutes</dd></div>
-                <div><dt>Control</dt><dd>PLC with touch panel, card or app call</dd></div>
-                <div><dt>Safety</dt><dd>Door interlocks, car position sensors, emergency stops</dd></div>
-              </dl>
-              <p class="design-note">Typical values. We confirm the exact sizes after a site survey.</p>
-            </div>
-            <div>
-              <h4>Best for</h4>
-              <ul class="check-list">
-                <li>Small plots that need many spaces</li>
-                <li>Commercial and residential towers</li>
-                <li>Sites where a ramp will not fit</li>
-              </ul>
-              <h4>Your site needs</h4>
-              <ul class="check-list">
-                <li>A plot of about 7 × 6.5 m including walls</li>
-                <li>A foundation designed for the tower</li>
-                <li>Three-phase power and a standby supply</li>
-              </ul>
-            </div>
-          </div>
+          <p class="design-note">Dimensions in millimetres, as marked on the client data sheets. The final layout is confirmed after a site survey.</p>
         </div>
 
-        <!-- Full range from the AES introduction letter ------------------ -->
+        <!-- Range from the client data sheets ---------------------------- -->
         <div class="range" id="range">
           <div class="range-head">
-            <h3 id="range-title">Full range we supply</h3>
-            <p>Through Aakruti Engineering &amp; Services, we design, develop, manufacture and supply these parking systems.</p>
+            <h3 id="range-title">Models in our range</h3>
+            <p>Every model below is taken from the client's data sheets for the three parking systems.</p>
           </div>
           <ul class="range-list">
             <li class="range-item">
-              <h4>Hydraulic two-post car stacker</h4>
-              <p>Two cars in one bay, lifted by a hydraulic platform.</p>
-              <a class="link-cta" href="/stack-parking-system/">Stack parking system<span class="visually-hidden"> — hydraulic two-post car stacker</span></a>
+              <h4>4 Post Mechanical Stacker</h4>
+              <p>2 cars · 5000 × 1950 mm plan · 4000 mm high.</p>
+              <a class="link-cta" href="#design-stack">Stack parking system<span class="visually-hidden"> — 4 Post Mechanical Stacker</span></a>
             </li>
             <li class="range-item">
-              <h4>Mechanical four-post car stacker</h4>
-              <p>A four-post frame for heavier cars and wider platforms.</p>
-              <a class="link-cta" href="/stack-parking-system/">Stack parking system<span class="visually-hidden"> — mechanical four-post car stacker</span></a>
+              <h4>Three Level Dependent Mechanical Stack</h4>
+              <p>3 cars · 5750 × 2725 mm plan · 6150 mm high.</p>
+              <a class="link-cta" href="#design-stack">Stack parking system<span class="visually-hidden"> — Three Level Dependent Mechanical Stack</span></a>
             </li>
             <li class="range-item">
-              <h4>Mechanical two-post cantilever</h4>
-              <p>Posts on one side only, so the bay stays open.</p>
-              <a class="link-cta" href="/stack-parking-system/">Stack parking system<span class="visually-hidden"> — mechanical two-post cantilever</span></a>
+              <h4>Mechanical Puzzle on Ground</h4>
+              <p>2 to 5 levels · 3 to 29 cars.</p>
+              <a class="link-cta" href="#design-puzzle">Puzzle parking system<span class="visually-hidden"> — Mechanical Puzzle on Ground</span></a>
             </li>
             <li class="range-item">
-              <h4>Hydraulic three-level stacker</h4>
-              <p>Three cars in one bay. On-ground or pit type.</p>
-              <a class="link-cta" href="/stack-parking-system/">Stack parking system<span class="visually-hidden"> — hydraulic three-level stacker</span></a>
+              <h4>Pit Type Mechanical Puzzle</h4>
+              <p>−1 level with +2 to +5, or −2 levels with +3 to +5 above ground.</p>
+              <a class="link-cta" href="#design-puzzle">Puzzle parking system<span class="visually-hidden"> — Pit Type Mechanical Puzzle</span></a>
             </li>
             <li class="range-item">
-              <h4>Mechanical three-level stacker</h4>
-              <p>Three cars in one bay. On-ground or pit type.</p>
-              <a class="link-cta" href="/stack-parking-system/">Stack parking system<span class="visually-hidden"> — mechanical three-level stacker</span></a>
+              <h4>Pit Type 3 Level Hydraulic Puzzle</h4>
+              <p>3 levels · 5 to 23 cars.</p>
+              <a class="link-cta" href="#design-puzzle">Puzzle parking system<span class="visually-hidden"> — Pit Type 3 Level Hydraulic Puzzle</span></a>
             </li>
             <li class="range-item">
-              <h4>Puzzle parking system</h4>
-              <p>On-ground type up to 6 levels. Pit type from −2 to +6 levels.</p>
-              <a class="link-cta" href="/puzzle-parking-system/">Puzzle parking system<span class="visually-hidden"> — on-ground and pit types</span></a>
+              <h4>Back to Back Puzzle Parking</h4>
+              <p>3, 4 or 5 levels · 8 to 72 cars.</p>
+              <a class="link-cta" href="#design-puzzle">Puzzle parking system<span class="visually-hidden"> — Back to Back Puzzle Parking</span></a>
             </li>
             <li class="range-item">
-              <h4>Tower parking system</h4>
-              <p>RCC (reinforced cement concrete) or M.S. (mild steel) structure.</p>
-              <a class="link-cta" href="/tower-parking-system/">Tower parking system<span class="visually-hidden"> — RCC and M.S. structure</span></a>
+              <h4>Tower Parking — RCC Type</h4>
+              <p>7300 × 6350 mm pit · three bays of 2250 mm.</p>
+              <a class="link-cta" href="#design-tower">Tower parking system<span class="visually-hidden"> — RCC Type</span></a>
+            </li>
+            <li class="range-item">
+              <h4>Tower Parking — RCC Type 2×2</h4>
+              <p>11770 × 6480 mm pit · four car bays of 2200 mm around the central lift.</p>
+              <a class="link-cta" href="#design-tower">Tower parking system<span class="visually-hidden"> — RCC Type 2×2</span></a>
             </li>
           </ul>
           <p class="range-also"><strong>Also supplied:</strong> car lifts and fabricated automobile components and assemblies for the material handling and automotive industries.</p>
@@ -1090,11 +1083,11 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary>Which car parking system is right for my building?</summary>
-            <p>It depends on your available space, the number of cars and the height you can use. A stack parking system is the simplest way to fit two cars in one bay. A puzzle parking system fits more cars on multiple levels, and a tower parking system gives the most cars in the smallest footprint. We visit your site first and recommend the system that fits.</p>
+            <p>It depends on your available space, the number of cars and the height you can use. We supply a 4 Post Mechanical Stacker for 2 cars and a Three Level Dependent Mechanical Stack for 3 cars, five puzzle parking layouts, and two RCC tower parking layouts. We visit your site first and recommend the system that fits.</p>
           </details>
           <details class="faq-item">
             <summary>What is the difference between a stack, puzzle and tower parking system?</summary>
-            <p>A stack parking system lifts a car on a platform so another can park underneath; we supply two-level and three-level stackers. A puzzle parking system moves pallets up, down and sideways, so any car can be retrieved without moving the others by hand. A tower parking system uses a central lift to carry cars to racks on either side, giving the highest capacity in a small plot.</p>
+            <p>A stack parking system lifts a car on a platform so another can park underneath; the data sheets cover 2-car and 3-car stack models. A puzzle parking system moves pallets up, down and sideways across levels, in on-ground, pit type, hydraulic and back to back layouts. A tower parking system uses a central lift with car bays on both sides; the data sheets cover the RCC Type and RCC Type 2×2.</p>
           </details>
           <details class="faq-item">
             <summary>Where do you install car parking systems?</summary>
@@ -1340,7 +1333,7 @@
 
       <div class="footer-bottom">
         <p>&copy; <span id="year">2026</span> AES CAR PARKING. All rights reserved.</p>
-        <p>Drawings show typical layouts and are not to scale.</p>
+        <p>Drawings are reproduced from the client's CAD data sheets. Dimensions are in millimetres; the final layout is confirmed after a site survey.</p>
       </div>
     </div>
   </footer>
